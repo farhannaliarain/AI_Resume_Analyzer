@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-core
+langchain-mistralai
+PyPDF2
+pdfplumber
+python-docx
+python-dotenv
